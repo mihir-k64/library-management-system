@@ -22,3 +22,17 @@ This project follows a structured Git workflow:
 - **feature**: New feature development branches
 - **release**: Pre-production testing branches
 - **hotfix**: Critical bug fixes
+
+## Version 1.0 Release Notes
+
+### New Features
+- Book addition with title, author, and ISBN
+- Search functionality to find books by title or author
+- Clean and responsive UI design
+- Book status tracking (Available/Issued)
+
+### Release Date
+February 8, 2026
+
+### Contributors
+- Mihir Katakdhond
