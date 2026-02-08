@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Digital Library Management System</h1>
+        <p>Manage your books efficiently</p>
+    </header>
+    
+    <main>
+        <section class="add-book">
+            <h2>Add New Book</h2>
+            <form id="bookForm">
+                <input type="text" id="title" placeholder="Book Title" required>
+                <input type="text" id="author" placeholder="Author Name" required>
+                <button type="submit">Add Book</button>
+            </form>
+        </section>
+        
+        <section class="book-list">
+            <h2>Available Books</h2>
+            <div id="books"></div>
+        </section>
+    </main>
+    
+    <script src="script.js"></script>
+</body>
+</html>
